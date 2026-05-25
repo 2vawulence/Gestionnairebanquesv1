@@ -1,4 +1,15 @@
-package PACKAGE_NAME;
+public class COD extends BankAccount {
 
-public class COD {
+        private int duration;
+
+        public COD(String account, double balance, int duration) {
+            super(account, balance);
+            this.duration = duration;
+        }
+
+        public void afficher() {
+            afficherInfos();
+            System.out.println("Durée (mois) : " + duration);
+        }
+
 }
